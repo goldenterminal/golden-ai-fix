@@ -45,4 +45,6 @@ The private alpha focuses on Windows PCs. We haven’t announced a public compat
 **Is the source code available?**  
 Golden AI Fix is proprietary. This repository contains product documentation and illustrations only.
 
+Questions about Golden AI Fix? Email [hello@goldenterminal.dev](mailto:hello@goldenterminal.dev). Please keep device logs and personal files out of your message.
+
 [Explore the Golden Terminal family](https://github.com/goldenterminal)
